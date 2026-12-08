@@ -1,4 +1,5 @@
-#include "algoutil.hpp"
+﻿#include "algoutil.hpp"
+#include "base_encoding.hpp"
 #include "bitmap.hpp"
 #include "bloomfilter.hpp"
 #include "common.hpp"
@@ -59,6 +60,7 @@ int main(int argc, char* argv[])
     // TestThreadPool();
     // TestAlgorithmUtil();
     // BitmapTest();
+    TestBaseEncoding();
     // TestHash();
     // TestBloomFilter();
     // TestHyperLogLog();
