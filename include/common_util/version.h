@@ -28,4 +28,4 @@
  * @brief Library version.
  *
  */
-#define CUTL_VERSION "1.8.14"
+#define CUTL_VERSION "1.9.0"
